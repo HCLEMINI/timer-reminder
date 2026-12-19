@@ -3,6 +3,7 @@ name = "timer-reminder"
 version = "1.0.0"
 edition = "2024"
 description = "基于 Rust 的周期全屏定时提醒工具"
+license = "MIT"
 authors = ["Timer Reminder"]
 
 [dependencies]

@@ -96,6 +96,7 @@ Release 构建产物为 `target\release\timer-reminder.exe`（约 650 KB，含 9
 
 ```
 Cargo.toml / Cargo.lock
+LICENSE        MIT 开源许可证
 build.rs       构建脚本：调用 embed-resource 把图标资源编进 EXE
 app.rc         Windows 资源脚本（1 ICON "assets/timer.ico"）
 .gitignore     忽略 target/、dist/、.cargo/ 等本地构建产物
@@ -126,3 +127,7 @@ Release 版实测（Windows 11，2560×1600，175% DPI）：
 - 任务管理器“内存”列对应的专用工作集：实测在约 **1.8–7.5 MB** 之间（多数会话空闲约 7.3 MB、全屏弹窗显示时约 7.4–7.5 MB、连续多轮峰值约 7.5 MB；未触发输入法注入的会话空闲约 1.8 MB），稳定低于 10 MB。
 - 另：总工作集约 17–30 MB（含系统与输入法注入的共享 DLL 页面，记事本等普通程序在本机也约 32 MB）；提交内存约 2.5–9.7 MB。
 - 旧版 egui/OpenGL 实现实测总工作集 167 MB、专用工作集 120 MB，本版已整体替换。
+
+## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
