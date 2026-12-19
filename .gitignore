@@ -1,0 +1,12 @@
+# 本地构建产物与缓存
+/target/
+/dist/
+/.cargo/
+*.exe
+*.pdb
+
+# 编辑器 / 系统杂项
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
