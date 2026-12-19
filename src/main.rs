@@ -1,9 +1,11 @@
-#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+#![cfg_attr(all(not(debug_assertions), not(test)), windows_subsystem = "windows")]
 
 mod app;
 mod config;
+mod core;
 mod theme;
+mod widgets;
 
 fn main() {
-    std::process::exit(app::run());
+    app::run();
 }

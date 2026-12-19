@@ -61,6 +61,7 @@ impl Config {
     }
 
     /// 设置某个预设周期（秒）。
+    #[cfg(test)]
     pub fn set_from_seconds(&mut self, total: u64) {
         let total = total.min(u64::from(MAX_HOURS) * 3600 + 59 * 60 + 59);
         self.hours = (total / 3600) as u32;
