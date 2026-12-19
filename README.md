@@ -136,6 +136,11 @@ src/
   theme.rs     GDI 配色、字体/画刷缓存与圆角矩形/圆环/文字等绘制工具
 ```
 
+## 开发说明
+
+- **Agent Harness**：本项目在豆包办公模式（Doubao Work）的 Agent Harness 中开发完成。由单一主 Agent 驱动本地工具调用循环，使用文件读写、PowerShell 命令执行、Cargo 构建与单元测试、界面截图验证与图标资源嵌入检查等能力；构建和测试均在本地 Windows 环境执行。
+- **使用模型**：代码生成、问题分析与文档编写由豆包大模型（Doubao）完成，具体服务端模型版本由平台维护，仓库不固定或声明模型版本号。
+
 ## 实现说明
 
 - 技术栈：纯 Win32 + GDI（`windows-sys`）、`serde` / `serde_json`、`chrono`，不依赖 `eframe` / `egui` / OpenGL；`embed-resource` 仅为构建期依赖，不进入运行时。
